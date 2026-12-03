@@ -34,7 +34,7 @@
 		"test:watch": "jest --watch"
 	},
 	"dependencies": {
-		"immer": "11.2.10",
+		"immer": "11.2.13",
 		"lodash-es": "4.18.1",
 		"pandora-api": "github:Project-Pandora-Game/pandora#master&path:pandora-api",
 		"pandora-common": "github:Project-Pandora-Game/pandora#master&path:pandora-common",
