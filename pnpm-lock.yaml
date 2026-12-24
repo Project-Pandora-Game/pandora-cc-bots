@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       immer:
-        specifier: 11.2.14
-        version: 11.2.14
+        specifier: 11.2.15
+        version: 11.2.15
       lodash-es:
         specifier: 4.18.1
         version: 4.18.1
@@ -232,8 +232,8 @@ importers:
         specifier: 7.1.5
         version: 7.1.5
       discord-api-types:
-        specifier: 0.38.63
-        version: 0.38.63
+        specifier: 0.38.64
+        version: 0.38.64
       eslint:
         specifier: 9.39.5
         version: 9.39.5(supports-color@8.1.1)
@@ -1258,8 +1258,8 @@ packages:
     resolution: {integrity: sha512-TLz+x/vEXm/Y7P7wn1EJFNLxYpUD4TgMosxY6fAVJUnJMbupHBOncxyWUG9OpTaH9EBD7uFI5LfEgmMOc54DsA==}
     engines: {node: '>=8'}
 
-  discord-api-types@0.38.63:
-    resolution: {integrity: sha512-pF6Qq+htBYCFqIxUWdekF1at2kVVGJ5d1d6n3QkIdLyElofFUOsAsgmfdgs+W7qT5MqnQyLzJRgptJ5i3jDwHg==}
+  discord-api-types@0.38.64:
+    resolution: {integrity: sha512-86cY141WU4rnn8sa0wBrfth/p3k5fIxUSu4qAMD1R0gzDWlBfDGEhxT/mk7x4HXQ0SLSp8qpuYebbP6rUgydGg==}
 
   doctrine@2.1.0:
     resolution: {integrity: sha512-35mSku4ZXK0vfCuHEDAwt55dg2jNajHZ1odvF+8SSr82EsZY4QmXfuWso8oEd8zRhVObSN18aM0CjSdoBX7zIw==}
@@ -1621,8 +1621,8 @@ packages:
   immer@11.2.10:
     resolution: {integrity: sha512-pzANBj+0A9u+prdhBJ14DVi44vCvVUQzBa8DKt6I0AMCokPHtt722BK9IX5bFC70xUSU9TnzLRIJLTGqIzjEFw==}
 
-  immer@11.2.14:
-    resolution: {integrity: sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==}
+  immer@11.2.15:
+    resolution: {integrity: sha512-KbRz5Jw/RH4d3OYZrRLqoSLS6E7/8HP2MN31oxO9ZnLaWgEEHIyR7cByB+JbfTCrir4m3CYsP079x5FVYMN7ug==}
 
   import-fresh@3.3.1:
     resolution: {integrity: sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==}
@@ -3772,7 +3772,7 @@ snapshots:
 
   detect-newline@3.1.0: {}
 
-  discord-api-types@0.38.63: {}
+  discord-api-types@0.38.64: {}
 
   doctrine@2.1.0:
     dependencies:
@@ -4236,7 +4236,7 @@ snapshots:
 
   immer@11.2.10: {}
 
-  immer@11.2.14: {}
+  immer@11.2.15: {}
 
   import-fresh@3.3.1:
     dependencies:
