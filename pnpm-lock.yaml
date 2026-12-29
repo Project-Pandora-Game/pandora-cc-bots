@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       immer:
-        specifier: 11.2.15
-        version: 11.2.15
+        specifier: 11.2.16
+        version: 11.2.16
       lodash-es:
         specifier: 4.18.1
         version: 4.18.1
@@ -1628,8 +1628,8 @@ packages:
   immer@11.2.10:
     resolution: {integrity: sha512-pzANBj+0A9u+prdhBJ14DVi44vCvVUQzBa8DKt6I0AMCokPHtt722BK9IX5bFC70xUSU9TnzLRIJLTGqIzjEFw==}
 
-  immer@11.2.15:
-    resolution: {integrity: sha512-KbRz5Jw/RH4d3OYZrRLqoSLS6E7/8HP2MN31oxO9ZnLaWgEEHIyR7cByB+JbfTCrir4m3CYsP079x5FVYMN7ug==}
+  immer@11.2.16:
+    resolution: {integrity: sha512-6bHcAbK1Wi2iAzaFWu7BYJc0h8GZPRjl30oMsdsWMJEdgi/2T3FdNz+q2I+yXRvz6JXG9a1eTCMkdLUYXimp+w==}
 
   import-fresh@3.3.1:
     resolution: {integrity: sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==}
@@ -4253,7 +4253,7 @@ snapshots:
 
   immer@11.2.10: {}
 
-  immer@11.2.15: {}
+  immer@11.2.16: {}
 
   import-fresh@3.3.1:
     dependencies:
